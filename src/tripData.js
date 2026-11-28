@@ -185,10 +185,6 @@ export const ESSENTIALS = [
     title: 'Készpénz (thai baht)',
     text: 'Taxihoz, piacokon és utcai ételstandoknál sokszor csak készpénzzel lehet fizetni. Érdemes kártyával készpénzt felvenni vagy helyben váltani.',
   },
-  {
-    title: 'Hasznos appok',
-    text: 'Grab (taxi és ételrendelés), Google Maps, Google Fordító, és egy thai eSIM vagy helyi SIM-kártya a mobilnethez.',
-  },
 ]
 
 // Day-by-day plan; times are local. `events` are fixed bookings,
@@ -255,5 +251,76 @@ export const TRIP_DAYS = [
       { time: '06:30', text: 'Érkezés haza, Budapestre 🏠' },
     ],
     programs: [],
+  },
+]
+
+const appIcon = (path) => `https://is1-ssl.mzstatic.com/image/thumb/${path}/128x128bb.jpg`
+
+// iosId is the App Store id, android the Google Play package (null if not available)
+export const APP_GROUPS = [
+  {
+    title: 'Általános',
+    apps: [
+      {
+        name: 'Revolut',
+        icon: appIcon('Purple221/v4/d5/0f/5c/d50f5c86-c0cd-4350-fa99-8a540f8dcf99/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png'),
+        description: 'Bankkártya és pénzváltás kedvező árfolyamon, kártyás fizetéshez és készpénzfelvételhez külföldön.',
+        iosId: '932493382',
+        android: 'com.revolut.revolut',
+      },
+      {
+        name: 'Google Translate',
+        icon: appIcon('Purple221/v4/2e/08/b8/2e08b880-280c-c950-fff2-8cd38eceaa7b/TranslateApp-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png'),
+        description: 'Fordítás szövegből, hangból és kamerával (menük, táblák). Érdemes letölteni a thai és a kínai nyelvet offline használatra.',
+        iosId: '414706506',
+        android: 'com.google.android.apps.translate',
+      },
+      {
+        name: 'Saily',
+        icon: appIcon('Purple211/v4/5a/f5/1e/5af51e08-6a2d-7c9e-dbe6-1e47a1edfdc5/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png'),
+        description: 'eSIM mobilnet külföldre, SIM-kártya csere nélkül. Indulás előtt kell telepíteni.',
+        note: 'Mindenki meghívót kap tőlem, azzal regisztráljatok. Árak: Kína 4,5 USD / 1 GB, Thaiföld 5 USD / 3 GB.',
+        iosId: '6475045151',
+        android: 'com.saily.android',
+      },
+    ],
+  },
+  {
+    title: 'Kína',
+    apps: [
+      {
+        name: 'Alipay',
+        icon: appIcon('Purple221/v4/f4/06/88/f4068821-cf5e-31bb-ac2b-1f49f8056ba7/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png'),
+        description: 'Kínában szinte mindenhol ezzel fizetnek. Külföldi bankkártyát is hozzá lehet adni.',
+        iosId: '333206289',
+        android: 'com.eg.android.AlipayGphone',
+      },
+      {
+        name: 'Apple Maps',
+        icon: appIcon('Purple211/v4/98/53/2e/98532ed4-879d-02f7-5021-84082f28593e/mapsCalistoga-0-0-1x_U007epad-0-1-0-85-220.png'),
+        description: 'Kínában a Google Maps nem megbízható, az Apple Maps viszont pontos térképet ad. iPhone-on előre telepítve van.',
+        iosId: '915056765',
+        android: null,
+      },
+    ],
+  },
+  {
+    title: 'Thaiföld',
+    apps: [
+      {
+        name: 'Grab',
+        icon: appIcon('Purple211/v4/b6/ba/e8/b6bae876-ebc9-98f4-6024-ea0bf3ef9379/GrabIcon-0-0-1x_U007emarketing-0-6-0-85-220.png'),
+        description: 'Taxi, robogós fuvar és ételrendelés előre látható áron. Thaiföldön a legelterjedtebb.',
+        iosId: '647268330',
+        android: 'com.grabtaxi.passenger',
+      },
+      {
+        name: 'Bolt',
+        icon: appIcon('Purple211/v4/ea/d1/df/ead1dfef-326f-c861-3182-05ef62b4499b/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png'),
+        description: 'A Grab alternatívája fuvarokhoz, sokszor olcsóbb. Érdemes mindkettőben összevetni az árat.',
+        iosId: '675033630',
+        android: 'ee.mtakso.client',
+      },
+    ],
   },
 ]

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import Apps from './components/Apps.jsx'
 import Budget from './components/Budget.jsx'
 import CityWidgets from './components/CityWidgets.jsx'
 import Countdown from './components/Countdown.jsx'
@@ -74,6 +75,9 @@ function Essentials() {
         A beutazási szabályok változhatnak, indulás előtt érdemes ellenőrizni őket a thai és a kínai
         hatóságok oldalán.
       </p>
+
+      <h2 className="subsection-title">Szükséges alkalmazások</h2>
+      <Apps />
     </>
   )
 }

@@ -262,6 +262,14 @@ export const APP_GROUPS = [
     title: 'Általános',
     apps: [
       {
+        name: 'Saily',
+        icon: appIcon('Purple211/v4/5a/f5/1e/5af51e08-6a2d-7c9e-dbe6-1e47a1edfdc5/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png'),
+        description: 'eSIM mobilnet külföldre, SIM-kártya csere nélkül. Indulás előtt kell telepíteni.',
+        note: 'Mindenki meghívót kap tőlem, azzal regisztráljatok. Árak: Kína 4,5 USD / 1 GB, Thaiföld 5 USD / 3 GB.',
+        iosId: '6475045151',
+        android: 'com.saily.android',
+      },
+      {
         name: 'Revolut',
         icon: appIcon('Purple221/v4/d5/0f/5c/d50f5c86-c0cd-4350-fa99-8a540f8dcf99/AppIcon-Production-0-0-1x_U007epad-0-1-85-220.png'),
         description: 'Bankkártya és pénzváltás kedvező árfolyamon, kártyás fizetéshez és készpénzfelvételhez külföldön.',
@@ -288,14 +296,6 @@ export const APP_GROUPS = [
         description: 'MI-asszisztens kérdésekhez, ajánlásokhoz és gyors fordításhoz útközben. Elég ez vagy a Gemini.',
         iosId: '6448311069',
         android: 'com.openai.chatgpt',
-      },
-      {
-        name: 'Saily',
-        icon: appIcon('Purple211/v4/5a/f5/1e/5af51e08-6a2d-7c9e-dbe6-1e47a1edfdc5/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png'),
-        description: 'eSIM mobilnet külföldre, SIM-kártya csere nélkül. Indulás előtt kell telepíteni.',
-        note: 'Mindenki meghívót kap tőlem, azzal regisztráljatok. Árak: Kína 4,5 USD / 1 GB, Thaiföld 5 USD / 3 GB.',
-        iosId: '6475045151',
-        android: 'com.saily.android',
       },
     ],
   },

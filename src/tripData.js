@@ -276,6 +276,20 @@ export const APP_GROUPS = [
         android: 'com.google.android.apps.translate',
       },
       {
+        name: 'Gemini',
+        icon: appIcon('Purple211/v4/00/42/70/0042705c-df7a-cff7-d36e-bc19b959ee3e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png'),
+        description: 'MI-asszisztens kérdésekhez, ajánlásokhoz és gyors fordításhoz útközben. Elég ez vagy a ChatGPT.',
+        iosId: '6477489729',
+        android: 'com.google.android.apps.bard',
+      },
+      {
+        name: 'ChatGPT',
+        icon: appIcon('Purple221/v4/04/d8/a7/04d8a7fa-77ca-bf40-12e4-5f32c94b8824/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png'),
+        description: 'MI-asszisztens kérdésekhez, ajánlásokhoz és gyors fordításhoz útközben. Elég ez vagy a Gemini.',
+        iosId: '6448311069',
+        android: 'com.openai.chatgpt',
+      },
+      {
         name: 'Saily',
         icon: appIcon('Purple211/v4/5a/f5/1e/5af51e08-6a2d-7c9e-dbe6-1e47a1edfdc5/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png'),
         description: 'eSIM mobilnet külföldre, SIM-kártya csere nélkül. Indulás előtt kell telepíteni.',

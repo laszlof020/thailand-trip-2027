@@ -234,7 +234,7 @@ export default function Planner() {
       <BookingTodos onSelect={jumpTo} />
 
       <p className="planner-note">
-        Árak fejenként, 2026. december 25-i adatok. 1 THB ≈ 10 Ft, 1 CNY ≈ 51 Ft. Foglalás előtt
+        Árak fejenként, 2026. december 26-i adatok. 1 THB ≈ 10 Ft, 1 CNY ≈ 51 Ft. Foglalás előtt
         ellenőrizd az aktuális árat.
       </p>
 

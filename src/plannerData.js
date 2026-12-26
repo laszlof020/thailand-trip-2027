@@ -264,7 +264,7 @@ export const PROGRAM_DAYS = [
     date: '2027-01-12',
     city: 'Shanghai',
     title: 'Shanghai átszállás',
-    dayCost: 'kb. 300 CNY (≈ 15 000 Ft), kajával',
+    dayCost: 'kb. 285 CNY (≈ 14 500 Ft), kajával',
     important: 'Legkésőbb 14:00-kor induljatok vissza a belvárosból. Kínában az Apple Maps linkeket használjátok, ott a Google Maps nem megbízható.',
     tips: [
       '8:30 után értek ki a reptérről: hagyjátok ki a Yu-kertet és a kompot.',
@@ -282,8 +282,8 @@ export const PROGRAM_DAYS = [
       {
         time: '07:15',
         title: 'Maglev, majd 2-es metró a belvárosba',
-        desc: '300 km/h-s mágnesvasút, 8 perc a Longyang Roadig, onnan metró az East Nanjing Roadig. Az első vonat 7:02-kor indul.',
-        price: '54 CNY (≈ 2 750 Ft)',
+        desc: '300 km/h-s mágnesvasút, 8 perc a Longyang Roadig, onnan metró az East Nanjing Roadig. Az első vonat 7:02-kor indul. A pénztárnál mutassátok meg az aznapi repülőjegyet: így 40 CNY a Maglev, anélkül 50.',
+        price: '44 CNY (≈ 2 250 Ft)',
         places: ['longyang'],
         bookingStatus: 'helyszínen',
       },
@@ -340,8 +340,8 @@ export const PROGRAM_DAYS = [
       {
         time: '13:50',
         title: 'Vissza a reptérre',
-        desc: '2-es metró a Longyang Roadig, onnan Maglev. 14:45 körül értek a reptérre.',
-        price: '54 CNY (≈ 2 750 Ft)',
+        desc: 'Aznapi repülőjeggyel. 2-es metró a Longyang Roadig, onnan Maglev. 14:45 körül értek a reptérre.',
+        price: '44 CNY (≈ 2 250 Ft)',
         places: ['longyang'],
         bookingStatus: 'helyszínen',
       },
@@ -394,32 +394,44 @@ export const PROGRAM_DAYS = [
   {
     date: '2027-01-14',
     city: 'Phuket',
-    title: 'Phi Phi- és James Bond-sziget',
-    dayCost: '4 750 THB (≈ 47 500 Ft)',
+    title: 'Kata Beach, laza strandnap',
+    dayCost: 'ingyenes, csak a kaja',
+    alternatives: {
+      title: 'Kevésbé turistás strandok a Kata Beach helyett',
+      items: [
+        {
+          place: 'ao-yon',
+          text: 'Gyenge úszóknak a legjobb: nyugodt víz, főleg thai családok, kb. 15 perc a szállástól. A visszautat előre beszéljétek meg.',
+        },
+        {
+          place: 'nai-yang',
+          text: 'Hosszú part, helyiek piknikeznek a fák alatt, olcsó éttermek. A reptér mellett, messze a szállástól. A nemzeti parki részen 200 THB belépőt kérhetnek.',
+        },
+        {
+          place: 'banana',
+          text: 'Kicsi, pálmás öböl. 9 körül menjetek, 11-re megtelik. Parkolás kb. 150 THB, a Google Maps belépődíjat is jelez, ezt indulás előtt ellenőrizzétek.',
+        },
+        {
+          place: 'karon',
+          text: 'Hosszú és tágas, nyugodtabb Patongnál, de ismert turistastrand.',
+        },
+      ],
+    },
     items: [
       {
-        time: '06:30',
-        title: 'Gyorshajós túra: James Bond + Phi Phi',
-        desc: 'Kb. 6:30–18:00. James Bond-sziget, kenuzás, ebéd a Panyee úszófaluban, Phi Phi-szigetek, sznorkel, transzferrel.',
-        price: '4 750 THB (≈ 47 500 Ft), mindennel együtt',
-        places: ['james-bond', 'maya-bay'],
-        bookingStatus: 'foglalni kell',
-        bookingLinks: [
-          {
-            label: 'Phuket Tours Direct',
-            url: 'https://www.phukettoursdirect.com/phi-phi-james-bond-speedboat.html',
-          },
-          {
-            label: 'Headout (156 USD, 24 órával előtte lemondható)',
-            url: 'https://www.headout.com/speed-boat-tours/from-phuket-phi-phi-islands-and-james-bond-island-combo-speedboat-tour-with-lunch-and-snorkeling-e-56587/',
-          },
-        ],
-        note: 'Hosszú, rázós nap. Tengeribetegség elleni tabletta indulás előtt 45 perccel, és a hajó közepén vagy hátul üljetek. A megállóknál kérjetek mentőmellényt. Az árat foglalás előtt ellenőrizzétek.',
+        time: '11:00',
+        title: 'Kata Beach',
+        desc: 'Fürdés, ebéd, masszázs.',
+        price: 'ingyenes',
+        places: ['kata'],
+        bookingStatus: 'nem kell',
+        note: 'Piros zászlónál ne menjetek a vízbe.',
       },
       {
-        time: '19:00',
-        title: 'Vacsora az Old Townban',
-        places: ['old-town'],
+        time: '18:00',
+        title: 'Naplemente a parton, vacsora a környéken',
+        desc: 'Másnap 8:30-kor indul az állatos nap, ezért legyen korai este.',
+        price: 'ingyenes, csak a vacsora',
         bookingStatus: 'nem kell',
       },
     ],
@@ -428,7 +440,7 @@ export const PROGRAM_DAYS = [
     date: '2027-01-15',
     city: 'Phuket',
     title: 'Állatos nap és Beyond Skywalk',
-    dayCost: '4 300 THB (≈ 43 000 Ft) + autó kb. 950 THB',
+    dayCost: '4 400 THB (≈ 44 000 Ft) + autó kb. 950 THB',
     items: [
       {
         time: '08:30',
@@ -482,8 +494,7 @@ export const PROGRAM_DAYS = [
         time: '14:00',
         title: 'Gibbon Rehabilitation Project',
         desc: '1 órás vezetett program.',
-        price: 'kb. 1 000 THB (≈ 10 000 Ft)',
-        priceEstimated: true,
+        price: '1 100 THB (≈ 11 000 Ft)',
         places: ['gibbon'],
         bookingStatus: 'foglalni kell',
         bookingLinks: [
@@ -514,54 +525,44 @@ export const PROGRAM_DAYS = [
   {
     date: '2027-01-16',
     city: 'Phuket',
-    title: 'Strand és Bangla Road',
-    dayCost: 'ingyenes programok, csak a fogyasztás',
-    alternatives: {
-      title: 'Kevésbé turistás strandok a Kata Beach helyett',
-      items: [
-        {
-          place: 'ao-yon',
-          text: 'Gyenge úszóknak a legjobb: nyugodt víz, főleg thai családok, kb. 15 perc a szállástól. A visszautat előre beszéljétek meg.',
-        },
-        {
-          place: 'nai-yang',
-          text: 'Hosszú part, helyiek piknikeznek a fák alatt, olcsó éttermek. A reptér mellett, messze a szállástól. A nemzeti parki részen 200 THB belépőt kérhetnek.',
-        },
-        {
-          place: 'banana',
-          text: 'Kicsi, pálmás öböl. 9 körül menjetek, 11-re megtelik. Parkolás kb. 150 THB, a Google Maps belépődíjat is jelez, ezt indulás előtt ellenőrizzétek.',
-        },
-        {
-          place: 'karon',
-          text: 'Hosszú és tágas, nyugodtabb Patongnál, de ismert turistastrand.',
-        },
-      ],
-    },
+    title: 'Phi Phi- és James Bond-sziget, este Bangla Road',
+    dayCost: '4 750 THB (≈ 47 500 Ft)',
     items: [
       {
-        time: '11:00',
-        title: 'Kata Beach',
-        desc: 'Fürdés, ebéd, masszázs.',
-        price: 'ingyenes',
-        places: ['kata'],
-        bookingStatus: 'nem kell',
-        note: 'Piros zászlónál ne menjetek a vízbe.',
+        time: '06:00',
+        title: 'Gyorshajós túra: James Bond + Phi Phi',
+        desc: 'Kb. 6:00–18:00, felvétel a szállásnál 6:00 és 7:00 között. James Bond-sziget, kenuzás, ebéd a Panyee úszófaluban, Phi Phi-szigetek, sznorkel, transzferrel.',
+        price: '4 750 THB (≈ 47 500 Ft), mindennel együtt',
+        places: ['james-bond', 'maya-bay'],
+        bookingStatus: 'foglalni kell',
+        bookingLinks: [
+          {
+            label: 'Phuket Tours Direct',
+            url: 'https://www.phukettoursdirect.com/phi-phi-james-bond-speedboat.html',
+          },
+          {
+            label: 'Headout (157 USD, 24 órával előtte lemondható)',
+            url: 'https://www.headout.com/speed-boat-tours/from-phuket-phi-phi-islands-and-james-bond-island-combo-speedboat-tour-with-lunch-and-snorkeling-e-56587/',
+          },
+        ],
+        note: 'Hosszú, rázós nap. Tengeribetegség elleni tabletta indulás előtt 45 perccel, és a hajó közepén vagy hátul üljetek. A megállóknál kérjetek mentőmellényt. A túra csak hétfőn és szombaton indul. Rossz idő esetén jan. 18-án, hétfőn pótolható, akkor a Coral-sziget marad ki. Az útlevélmásolatokat legkésőbb előző nap küldjétek el.',
       },
       {
-        time: '18:00',
+        time: '20:00',
         title: 'Patong Beach, vacsora',
-        price: 'ingyenes',
+        price: 'ingyenes, csak a vacsora',
         places: ['patong'],
         bookingStatus: 'nem kell',
       },
       {
-        time: '21:00',
+        time: '21:30',
         title: 'Bangla Road',
-        desc: 'A sziget bulis utcája.',
+        desc: 'A sziget bulis utcája, ha még bírjátok.',
         price: 'ingyenes, csak a fogyasztás',
         places: ['bangla'],
         bookingStatus: 'nem kell',
         note: 'Az utcán kínált „ping pong show”-kat hagyjátok ki, gyakran felfújt számlával végződnek. Rendelés előtt nézzétek meg az árat.',
+        optional: true,
       },
     ],
   },
@@ -744,18 +745,18 @@ export const PROGRAM_DAYS = [
     date: '2027-01-21',
     city: 'Bangkok',
     title: 'Vasúti és úszó piac, este thaibox',
-    dayCost: 'kb. 2 350 THB (≈ 23 500 Ft)',
+    dayCost: 'kb. 2 480 THB (≈ 24 800 Ft)',
     items: [
       {
         time: '07:00',
         title: 'Maeklong vasúti piac és Damnoen Saduak úszó piac',
-        desc: 'Csoportos túra, 7,5–9,5 óra.',
-        price: 'kb. 850 THB (≈ 8 500 Ft)',
+        desc: 'Csoportos túra, kb. 8 óra, indulás a Siam Paragontól.',
+        price: 'kb. 980 THB (≈ 9 800 Ft)',
         places: ['maeklong', 'damnoen'],
         bookingStatus: 'foglalni kell',
         bookingLinks: [
           {
-            label: 'Klook (4,8, több mint 23 ezer értékelés)',
+            label: 'Klook (29,65 USD-tól, 4,8, több mint 23 ezer értékelés)',
             url: 'https://www.klook.com/activity/3020-floating-markets-day-tour-bangkok/',
           },
           {
@@ -826,7 +827,7 @@ export const PROGRAM_DAYS = [
           },
         ],
         phone: '+66 62 184 4480',
-        note: 'Foglaláskor kérdezzétek meg az ebédmenü árát. Este jóval drágább.',
+        note: 'BBQ ebédmenü 490 vagy 690 THB, erre jön 7% áfa és 10% szervizdíj. Este jóval drágább.',
       },
       {
         time: '14:00',
@@ -1005,8 +1006,8 @@ export const BOOKING_TODOS = [
   },
   {
     when: 'Most',
-    text: 'Phi Phi + James Bond túra, jan. 14.',
-    date: '2027-01-14',
+    text: 'Phi Phi + James Bond túra, jan. 16.',
+    date: '2027-01-16',
   },
   {
     when: 'Most',

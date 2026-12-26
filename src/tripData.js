@@ -178,8 +178,8 @@ export const ESSENTIALS = [
     text: 'Kötelező és ingyenes. Érkezés előtt legfeljebb 72 órával kell kitölteni a tdac.immigration.go.th oldalon, tehát 2027. jan. 9. 22:00 és jan. 12. között (thai idő szerint).',
   },
   {
-    title: 'Kína: átszállás',
-    text: 'Shanghaiban és Guangzhouban is nemzetközi átszállás lesz, a repülőtér elhagyása nélkül ehhez 24 órán belül nem kell vízum. A magyarok kínai vízummentessége 2026. dec. 31-ig szól, indulás előtt érdemes ellenőrizni.',
+    title: 'Kína: vízummentes belépés',
+    text: 'Magyar állampolgárok 2028. dec. 31-ig legfeljebb 30 napra vízum nélkül léphetnek be Kínába, így Shanghaiban az átszállás alatt bemehetünk a városba. Guangzhouban csak átszállunk. Indulás előtt érdemes ellenőrizni a kínai nagykövetség oldalán.',
   },
   {
     title: 'Készpénz (thai baht)',
